@@ -150,9 +150,10 @@ Cette classe peut surcharger la méthode fillquery (elle doit implémenter l'int
 
 Pour cela il faut ajouter l'attribut with-handler="true". 
 
-||Attribut||Valeurs||Optionnel||Description|| 
-| factory | nom de classe | oui | Nom de la classe de factory |
-| with-parameter | true/false | oui, false par défaut | La classe de factory doit implémenter l'interface ```QueryParameterFiller``` de ```codjo-mad``` |
+Attribut|Valeurs|Optionnel|Description
+--------|-------|---------|-----------
+factory | nom de classe | oui | Nom de la classe de factory
+with-parameter | true/false | oui, false par défaut | La classe de factory doit implémenter l'interface ```QueryParameterFiller``` de ```codjo-mad```
 
 Exemples : 
 ```
@@ -266,17 +267,22 @@ Le résultat généré donne :
 Pour pouvoir utiliser le requêteur au niveau d'un écran liste d'une table, il faut utiliser les balises ```<handler-requetor/>``` et ```<doc-structure/>```.
 
 Exemple pour une table AP_TRANSACTION :
-```<feature>
+```
+<feature>
         <generate-all/>   
    <handler-requetor id="__transactionRequetorHandler__">
    </handler-requetor>     
         <doc-structure/>
-</feature>```
+</feature>
+```
+
 
 **Remarques concernant le bouton 'Affiche toutes les données'**
+
 Contrairement à ce que l'on pourrait penser, le bouton 'Affiche toutes les données' des écrans liste n'affiche pas toutes les données mais rafraîchit la sélection courante. Ainsi, si le requêteur renvoie deux enregistrements, le fait d'appuyer ensuite sur le bouton 'Affiche toutes les données' ne modifie pas la sélection (il n'affiche que ces deux enregistrements et non toute la table).
 
 **Alias dans le requêteur**
+
 Voici comment différencier dans une IHM du requêteur les noms logiques de  deux ou plus tables qui pointent au même referenciel (par exemple Personnes pour Manager et pour Sponsor).
 
 Exemple d'alias dans le requeteur :
@@ -293,7 +299,8 @@ Exemple d'alias dans le requeteur :
 </link>
 ...
 </handler-requetor>
-</entity>```
+</entity>
+```
 
 Notez le **"as Manager"** et **"as Sponsor"** dans la valise ```link to```. Dans l'IHM du requêteur, l'utilisateur pourra différencier entre les sponsors et managers (qui pointent vers la même table de referenciel) lors de l'utilisation du requêteur.
 
@@ -322,4 +329,4 @@ Exemple : Dans ce cas, le handler delete n'est pas généré (mais le handler up
 <user-quarantine name="com.agf.QUserIssuer" 
                  table="Q_AP_USER_ISSUER" 
                  delete="false"/>
-```
+```
