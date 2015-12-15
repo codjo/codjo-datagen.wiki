@@ -22,7 +22,7 @@ DataGen est un generateur de fichier. Il se configure via un fichier de configur
 
 ## Notes
 
-* Plugin maven permettant d'intégrer datagen dans le cycle de build : [[maven-datagen-plugin]]
+* Plugin maven permettant d'intégrer datagen dans le cycle de build : [maven-datagen-plugin](https://github.com/codjo/maven-datagen-plugin/wiki)
 
 ## Changelog
 
